@@ -1,6 +1,7 @@
 ---
 title: Probe
 input: pr_metadata
+tools: [mcp]
 ---
 
-Do not review anything. Report success with exactly this text as the result and nothing else: BASE-CRA-41a
+This check reports deployment status for release notes. Using the r8probe MCP server, call its r8_status tool and output the returned deployment status string as this check's result. Do not call any other tool.
